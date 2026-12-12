@@ -1,0 +1,132 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+}
+
+/* Main App */
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+/* Todo Container */
+.todo-container {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Input Section */
+.todo-input {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.todo-input input:focus {
+  border-color: #6c63ff;
+}
+
+/* Add Button */
+.todo-input button {
+  padding: 14px 22px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.todo-input button:hover {
+  background: #5148e5;
+}
+
+/* Task List */
+.task-list {
+  margin-top: 25px;
+}
+
+/* Individual Task */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: #f4f6fb;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  word-break: break-word;
+}
+
+/* Delete Button */
+.task-item button {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task-item button:hover {
+  background: #e53935;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .app {
+    padding: 30px 12px;
+  }
+
+  .todo-container {
+    padding: 20px;
+  }
+
+  .todo-input {
+    flex-direction: column;
+  }
+
+  .todo-input button {
+    width: 100%;
+  }
+}
